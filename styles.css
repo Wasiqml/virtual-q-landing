@@ -873,7 +873,7 @@ section {
 }
 
 @media (min-width: 768px) {
-    .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; }
+    .footer-grid { grid-template-columns: 2fr 1fr; }
 }
 
 .footer-brand .logo { margin-bottom: 16px; }
@@ -905,3 +905,8 @@ section {
     opacity: 1;
     transform: translateY(0);
 }
+
+/* No hero image: centre the text */
+.hero-container { grid-template-columns: 1fr; text-align: center; }
+.hero-content { max-width: 720px; margin: 0 auto; }
+.hero-buttons { justify-content: center; }
